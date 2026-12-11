@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# Environment / secrets — never commit real credentials
+.env
+
+# Relate database — recreated by setup instructions; keep the placeholder
+data/*
+!data/.gitkeep
+
+# Generated reports and local investigation artifacts
+reports/
+sample_repository/reports/
+
+# Streamlit runtime log
+streamlit.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
